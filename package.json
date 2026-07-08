@@ -1,0 +1,29 @@
+{
+  "name": "web-pengaduan-masyarakat",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node --experimental-require-module node_modules/nuxt/bin/nuxt.mjs build",
+    "dev": "node --experimental-require-module node_modules/nuxt/bin/nuxt.mjs dev",
+    "generate": "node --experimental-require-module node_modules/nuxt/bin/nuxt.mjs generate",
+    "preview": "node --experimental-require-module node_modules/nuxt/bin/nuxt.mjs preview",
+    "postinstall": "node --experimental-require-module node_modules/nuxt/bin/nuxt.mjs prepare"
+  },
+  "dependencies": {
+    "mysql2": "^3.22.5",
+    "nuxt": "^4.4.8",
+    "vue": "^3.5.39",
+    "vue-router": "^5.1.0"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@oxc-minify/binding-win32-x64-msvc": "^0.133.0",
+    "@oxc-parser/binding-win32-x64-msvc": "^0.133.0",
+    "@oxc-transform/binding-win32-x64-msvc": "^0.133.0",
+    "lucide-vue-next": "^1.0.0",
+    "oxc-minify": "^0.133.0",
+    "oxc-parser": "^0.133.0",
+    "oxc-transform": "^0.133.0",
+    "rolldown": "^1.1.4"
+  }
+}
